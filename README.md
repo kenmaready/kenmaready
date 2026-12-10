@@ -1,41 +1,6 @@
 <!-- ![header](https://capsule-render.vercel.app/api?type=wave&color=3865F5&height=300&section=header&text=Ken%20Maready&fontSize=64&fontColor=ffffff) -->
 # Ken Maready
 
-### Corporate/Technology Attorney & Software Developer
+### General Counsel for Technology & Growth Companies
 
-By day, I'm a lawyer working with technology companies (primarily startups), VCs and angel investors.  By night (and weekends), I've been teaching myself to program for about five years.  I've worked mostly in the SciPy stack (plus pytorch or tensorflow) for data/deep learning and the MERN stack for building applications, but I've also done extensive coursework in C++ and Java and have spent time learning functional languages like Haskell, Racket and MS, as well as the logical programming language Prolog.  I've been studying machine learning, particularly deep learning and AI, and am very interested in applying these technologies to financial markets.
-
-#### Languages/technologies I work with most:
-![c++](https://img.shields.io/static/v1?label=%20&message=C%2B%2B&labelColor=brown&color=white&logo=cplusplus)
-![nodejs](https://img.shields.io/static/v1?label=%20&message=nodejs&labelColor=white&color=brightgreen&logo=node.js)
-![flutter](https://img.shields.io/static/v1?label=%20&message=flutter&labelColor=blue&color=white&logo=flutter)
-![typescript](https://img.shields.io/static/v1?label=%20&message=typescript&labelColor=white&color=blue&logo=typescript)
-![mongodb](https://img.shields.io/static/v1?label=%20&message=MongoDB&labelColor=white&color=brightgreen&logo=mongodb) 
-![express](https://img.shields.io/static/v1?label=%20&message=express&labelColor=blue&color=white&logo=express) 
-![react](https://img.shields.io/static/v1?label=%20&message=react&labelColor=white&color=lightblue&logo=react)
-![javascript](https://img.shields.io/static/v1?label=%20&message=javascript&labelColor=blue&color=blue&logo=javascript)
-![python](https://img.shields.io/static/v1?label=%20&message=python&labelColor=white&color=blue&logo=python) 
-![scikit-learn](https://img.shields.io/static/v1?label=%20&message=scikit-learn&labelColor=white&color=orange&logo=scikit-learn) 
-![pytorch](https://img.shields.io/static/v1?label=%20&message=pytorch&labelColor=white&color=orange&logo=pytorch) 
-![pandas](https://img.shields.io/static/v1?label=%20&message=pandas&labelColor=blue&color=white&logo=pandas) 
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kenmaready&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-
-#### What I'm currently working on:
-An iOS twitter-clone.  The frontend is in Swift and, currently, the backend is on firebase but I may need to switch soon to an SQL database to allow for fast access to relationship tables for followers, following, replies, etc. 
-
-
-<!--
-**kenmaready/kenmaready** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+30 years advising technology and high-growth companies from formation through financing, M&A and exit, including angel, VC, PE and debt rounds, licensing, commercial contracts and board and investor matters. I also write code, mostly legal-tech and AI tools, because the best product counsel understands how the product actually gets built.
